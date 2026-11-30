@@ -1,0 +1,16 @@
+<!DOCTYPE html> 
+<html> 
+<head> 
+<title>JavaScript Function</title> 
+</head> 
+<body> 
+<h2>Function Example</h2> 
+<script> 
+function greet() 
+{ 
+document.write("Welcome to JavaScript!"); 
+} 
+greet(); 
+</script> 
+</body> 
+</html> 
