@@ -1,0 +1,73 @@
+<!DOCTYPE html> 
+<html xmlns="http://www.w3.org/1999/xhtml"> 
+<head> 
+<title>My College Website</title> 
+<style> 
+body{ 
+font-family: Arial; 
+background-color:#f2f2f2; 
+margin:0; 
+} 
+header{ 
+background-color:steelblue; 
+color:white; 
+text-align:center; 
+padding:15px; 
+} 
+nav{ 
+background-color:#333; 
+text-align:center; 
+padding:10px; 
+} 
+nav a{ 
+color:white; 
+text-decoration:none; 
+margin:15px; 
+} 
+section{ 
+padding:20px; 
+} 
+footer{ 
+background-color:steelblue; 
+color:white; 
+text-align:center; 
+padding:10px; 
+} 
+button{ 
+padding:8px 15px; 
+} 
+</style> 
+</head> 
+<body> 
+<header> 
+<h1>ABC College</h1> 
+</header> 
+<nav> 
+<a href="#">Home</a> 
+<a href="#">About</a> 
+<a href="#">Courses</a> 
+<a href="#">Contact</a> 
+</nav> 
+<section> 
+<h2>Welcome</h2> 
+<p> 
+Welcome to ABC College Website. 
+This website provides information about our college. 
+</p> 
+<button onclick="showMessage()"> 
+Click Here 
+</button> 
+<p id="msg"></p> 
+</section> 
+<footer> 
+Copyright © 2026 ABC College 
+</footer> 
+<script> 
+function showMessage() 
+{ 
+document.getElementById("msg").innerHTML= 
+"Welcome to ABC College!"; 
+} 
+</script> 
+</body> 
+</html>
