@@ -1,0 +1,22 @@
+File: student.xml 
+<?xml version="1.0" encoding="UTF-8"?> 
+<employees> 
+<employee> 
+<id>101</id> 
+<name>Rahul</name> 
+<department>CSE</department> 
+<salary>45000</salary> 
+</employee> 
+<employee> 
+<id>102</id> 
+<name>Anitha</name> 
+<department>ECE</department> 
+<salary>42000</salary> 
+</employee> 
+<employee> 
+<id>103</id> 
+<name>Rohan</name> 
+<department>EEE</department> 
+<salary>40000</salary> 
+</employee> 
+</employees>
