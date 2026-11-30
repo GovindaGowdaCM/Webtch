@@ -1,0 +1,12 @@
+<!DOCTYPE html> 
+<html> 
+<head> 
+<title>Basic PHP</title> 
+</head> 
+<body> 
+<h2>Basic PHP Program</h2> 
+<?php 
+echo "Welcome to PHP Programming!"; 
+?> 
+</body> 
+</html>
