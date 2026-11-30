@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?> 
+<?xml-stylesheet type="text/css" href="style.css"?> 
+ 
+<students> 
+ 
+    <student> 
+        <name>Rahul</name> 
+        <rollno>101</rollno> 
+        <department>CSE</department> 
+    </student> 
+ 
+    <student> 
+        <name>Anitha</name> 
+        <rollno>102</rollno> 
+        <department>ECE</department> 
+    </student> 
+ 
+    <student> 
+        <name>Rohan</name> 
+        <rollno>103</rollno> 
+        <department>EEE</department> 
+    </student> 
+ 
+    <student> 
+        <name>Arjun</name> 
+        <rollno>105</rollno> 
+        <department>AIML</department> 
+    </student> 
+ 
+</students> 
+File 2: style.css 
+students{ 
+    display:block; 
+    font-family:Arial; 
+    background-color:#f4f4f4; 
+    padding:15px; 
+} 
+ 
+student{ 
+    display:block; 
+    border:2px solid blue; 
+    margin:10px; 
+    padding:10px; 
+    background-color:white; 
+} 
+ 
+name, rollno, department{ 
+    display:block; 
+    margin:5px; 
+} 
+font-size:18px;
