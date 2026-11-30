@@ -1,0 +1,17 @@
+<!DOCTYPE html> 
+<html> 
+<head> 
+<title>Function with Parameters</title> 
+</head> 
+<body> 
+<h2>Function with Parameters</h2> 
+<script> 
+function add(a, b) 
+{ 
+return a + b; 
+} 
+let result = add(10, 20); 
+document.write("Sum = " + result); 
+</script> 
+</body> 
+</html>
