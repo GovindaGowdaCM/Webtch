@@ -1,0 +1,20 @@
+<!DOCTYPE html> 
+<html> 
+<head> 
+<title>PHP If-Else</title> 
+</head> 
+<body> 
+<h2>PHP If-Else Example</h2> 
+<?ph 
+$marks = 75; 
+if($marks >= 50) 
+{ 
+echo "Result : Pass"; 
+} 
+else 
+{ 
+echo "Result : Fail"; 
+} 
+?> 
+</body> 
+</html>
