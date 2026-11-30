@@ -1,0 +1,19 @@
+<!DOCTYPE html> 
+<html> 
+<head> 
+<title>If-Else Example</title> 
+</head> 
+<body> 
+<h2>If-Else Statement</h2> 
+<script> 
+let marks = 75; 
+if(marks >= 50) 
+{ 
+document.write("Result : Pass"); 
+} 
+else 
+{ 
+document.write("Result : Fail"); 
+} 
+</script> 
+</body></html>
