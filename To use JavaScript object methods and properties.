@@ -1,0 +1,21 @@
+<!DOCTYPE html> 
+<html> 
+<head> 
+<title>Object Methods</title> 
+</head> 
+<body> 
+<h2>Student Details</h2> 
+<script> 
+let student = { 
+name: "Rahul", 
+department: "CSE", 
+display: function() 
+{ 
+return "Name : " + this.name + 
+"<br>Department : " + this.department; 
+} 
+}; 
+document.write(student.display()); 
+</script> 
+</body> 
+</html> 
