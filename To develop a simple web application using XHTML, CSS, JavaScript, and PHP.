@@ -1,0 +1,79 @@
+<!DOCTYPE html> 
+<html xmlns="http://www.w3.org/1999/xhtml"> 
+<head> 
+<title>Student Feedback</title> 
+<style> 
+body 
+{ 
+font-family: Arial; 
+background-color: #f2f2f2; 
+} 
+.container 
+{ 
+width: 400px; 
+margin: auto; 
+background: white; 
+padding: 20px; 
+border: 1px solid black; 
+} 
+h2 
+{ 
+    text-align: center; 
+} 
+ 
+input, textarea 
+{ 
+    width: 100%; 
+    padding: 8px; 
+    margin-top: 5px; 
+    margin-bottom: 10px; 
+} 
+ 
+input[type=submit] 
+{ 
+    width: auto; 
+    padding: 8px 15px; 
+} 
+</style> 
+<script> 
+function validate() 
+{ 
+    var name = document.getElementById("name").value; 
+    var feedback = document.getElementById("feedback").value; 
+ 
+    if(name=="" || feedback=="") 
+    { 
+        alert("Please fill all fields"); 
+        return false; 
+    } 
+ 
+    return true; 
+} 
+</script> 
+</head> 
+<body> 
+<div class="container"> 
+<h2>Student Feedback Form</h2> 
+<form method="post" onsubmit="return validate();"> 
+Name: 
+<input type="text" name="name" id="name"> 
+Feedback: 
+<textarea name="feedback" id="feedback"></textarea> 
+<input type="submit" value="Submit"> 
+</form> 
+<?php 
+if($_POST) 
+{ 
+    $name = $_POST["name"]; 
+    $feedback = $_POST["feedback"]; 
+ 
+    echo "<h3>Feedback Submitted Successfully!</h3>"; 
+ 
+    echo "Name : ".$name."<br><br>"; 
+ 
+} 
+echo "Feedback : ".$feedback; 
+?> 
+</div> 
+</body> 
+</html> 
