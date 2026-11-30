@@ -1,0 +1,21 @@
+<!DOCTYPE html> 
+<html> 
+<head> 
+    <title>Media Query Example</title> 
+    <style> 
+        body{ 
+            background-color: lightblue; 
+            font-family: Arial; 
+        } 
+        @media screen and (max-width:600px){ 
+            body{ 
+                background-color: lightgreen; 
+            } 
+        } 
+    </style> 
+</head> 
+<body> 
+<h1>Media Query Example</h1> 
+<p>Resize the browser window to see the background color change.</p> 
+</body> 
+</html>
